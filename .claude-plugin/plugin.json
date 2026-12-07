@@ -1,0 +1,19 @@
+{
+  "name": "lead-practices",
+  "version": "1.0.0",
+  "description": "Engineering practice skills for leads: project kickoff, codebase audit, and auto-loading checklists for development, delivery, management and leadership.",
+  "author": {
+    "name": "Maksym Charuk"
+  },
+  "keywords": [
+    "frontend",
+    "typescript",
+    "angular",
+    "security",
+    "performance",
+    "accessibility",
+    "ci-cd",
+    "leadership"
+  ],
+  "license": "MIT"
+}

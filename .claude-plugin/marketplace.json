@@ -1,0 +1,13 @@
+{
+  "name": "lead-practices",
+  "owner": { "name": "Maksym Charuk" },
+  "metadata": { "description": "Personal marketplace for the lead-practices skills library." },
+  "plugins": [
+    {
+      "name": "lead-practices",
+      "source": "./",
+      "description": "Project kickoff, codebase audit and 48 practice skills across development, delivery, management and leadership.",
+      "version": "1.0.0"
+    }
+  ]
+}
